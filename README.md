@@ -19,7 +19,7 @@ Mobile engineer with 5+ years of experience building Flutter apps for iOS and An
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Riverpod](https://img.shields.io/badge/Riverpod-2D2D2D?style=for-the-badge&logo=flutter&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
+![Fastlane](https://img.shields.io/badge/Fastlane-00A040?style=for-the-badge&logo=fastlane&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### Find me
