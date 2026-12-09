@@ -1,13 +1,27 @@
-##  Hello
-- I'm a Mobile Application Developer with 4 years of experience
-- Currently expanding my skills in Swift and SwiftUI
-- I am eager to contribute to open source projects and collaborate with the developer community.
+## Hi, I'm Egemen 👋
 
+Mobile engineer with 5+ years of experience building Flutter apps for iOS and Android, with native work in Swift and SwiftUI.
+
+- 🛒 Built **Pazmanya**, an e-commerce app, end to end as the sole developer: Clean Architecture + Riverpod, iyzico payments, store releases (10K+ downloads on Google Play)
+- 🧩 Built **Solvi**, a two-sided service marketplace for Finland: customer and provider apps plus a Flutter Web admin panel in one **Melos monorepo**, with Stripe payments, Finnish bank ID verification and Socket.IO chat
+- 😂 Shipped **memGen**, a meme generator in 13 locales with RevenueCat in-app purchases
+- 🚚 Most recently worked on real-time fleet tracking apps used by 50,000+ users
+- 🤖 Use AI coding agents (Claude Code, Codex) every day
+- 🌱 Currently learning **TypeScript / Node.js** to work across the backend too
+- 💼 Open to remote mobile roles
 
 ### Tech Stack
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-2D2D2D?style=for-the-badge&logo=flutter&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
+### Find me
 
-
+[LinkedIn](https://linkedin.com/in/egemenongel) · [Website](https://egemenongel.com)
