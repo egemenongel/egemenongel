@@ -7,7 +7,7 @@ Mobile engineer with 5+ years of experience building Flutter apps for iOS and An
 - 😂 Shipped **memGen**, a meme generator in 13 locales with RevenueCat in-app purchases
 - 🚚 Most recently worked on real-time fleet tracking apps used by 50,000+ users
 - 🤖 Use AI coding agents (Claude Code, Codex) every day
-- 🌱 Currently learning **TypeScript / Node.js** to work across the backend too
+- 🌱 Currently learning TypeScript / Node.js and MongoDB to work across the backend too
 - 💼 Open to remote mobile roles
 
 ### Tech Stack
@@ -21,6 +21,8 @@ Mobile engineer with 5+ years of experience building Flutter apps for iOS and An
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Fastlane](https://img.shields.io/badge/Fastlane-00A040?style=for-the-badge&logo=fastlane&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### Find me
 
