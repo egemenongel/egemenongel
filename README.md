@@ -7,8 +7,17 @@ Mobile engineer with 5+ years of experience building Flutter apps for iOS and An
 - 😂 Shipped **memGen**, a meme generator in 13 locales with RevenueCat in-app purchases
 - 🚚 Most recently worked on real-time fleet tracking apps used by 50,000+ users
 - 🤖 Use AI coding agents (Claude Code, Codex) every day
-- 🌱 Currently learning TypeScript / Node.js and MongoDB to work across the backend too
+- 🌱 Currently learning **TypeScript / Node.js** and **MongoDB** to work across the backend too
 - 💼 Open to remote mobile roles
+
+### Apps on the stores
+
+| App | iOS | Android |
+|---|---|---|
+| Pazmanya | [App Store](https://apps.apple.com/app/id6744902175) | [Google Play](https://play.google.com/store/apps/details?id=com.pazmanya.app) |
+| Solvi (customer) | [App Store](https://apps.apple.com/app/id6753283302) | [Google Play](https://play.google.com/store/apps/details?id=fi.solvi) |
+| Solvi (provider) | [App Store](https://apps.apple.com/app/id6753283175) | [Google Play](https://play.google.com/store/apps/details?id=fi.solvi.provider) |
+| memGen | [App Store](https://apps.apple.com/app/id6476807825) | [Google Play](https://play.google.com/store/apps/details?id=com.egemenongel.memgen) |
 
 ### Tech Stack
 
@@ -19,7 +28,7 @@ Mobile engineer with 5+ years of experience building Flutter apps for iOS and An
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Riverpod](https://img.shields.io/badge/Riverpod-2D2D2D?style=for-the-badge&logo=flutter&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Fastlane](https://img.shields.io/badge/Fastlane-00A040?style=for-the-badge&logo=fastlane&logoColor=black)
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
