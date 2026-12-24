@@ -2,6 +2,7 @@
 
 Mobile engineer with 5+ years of experience building Flutter apps for iOS and Android, with native work in Swift and SwiftUI.
 
+- 🪲 Built and published **Pestiary**, a native iOS game in **Swift 6 and SwiftUI** with Metal shaders, Core Haptics and Game Center. On the foldable iPhone Duo, you close the phone like a book to squash the bugs
 - 🛒 Built **Pazmanya**, an e-commerce app, end to end as the sole developer: Clean Architecture + Riverpod, iyzico payments, store releases (10K+ downloads on Google Play)
 - 🧩 Built **Solvi**, a two-sided service marketplace for Finland: customer and provider apps plus a Flutter Web admin panel in one **Melos monorepo**, with Stripe payments, Finnish bank ID verification and Socket.IO chat
 - 😂 Shipped **memGen**, a meme generator in 13 locales with RevenueCat in-app purchases
@@ -14,6 +15,7 @@ Mobile engineer with 5+ years of experience building Flutter apps for iOS and An
 
 | App | iOS | Android |
 |---|---|---|
+| Pestiary | [App Store](https://apps.apple.com/app/id6835765176) | – |
 | Pazmanya | [App Store](https://apps.apple.com/app/id6744902175) | [Google Play](https://play.google.com/store/apps/details?id=com.pazmanya.app) |
 | Solvi (customer) | [App Store](https://apps.apple.com/app/id6753283302) | [Google Play](https://play.google.com/store/apps/details?id=fi.solvi) |
 | Solvi (provider) | [App Store](https://apps.apple.com/app/id6753283175) | [Google Play](https://play.google.com/store/apps/details?id=fi.solvi.provider) |
